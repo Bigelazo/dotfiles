@@ -221,10 +221,10 @@
   padding-left: 100%;
   background-image: var(--spice-equalizer);
 }
-:root .view-homeShortcutsGrid-equaliser {
-  background-image: var(--spice-equalizer);
-  background-size: cover;
-  padding-left: 35%;
+:root .view-homeShortcutsGrid-equaliserImage {
+  content: var(--spice-equalizer) !important;
+  width: 14px !important;
+  height: 14px !important;
 }
 :root .os-scrollbar-track,
 :root ::-webkit-scrollbar {

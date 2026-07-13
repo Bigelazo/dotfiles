@@ -40,7 +40,7 @@
       Spicetify.React.useState(initialValue);
 
     Spicetify.React.useEffect(() => {
-      const accent = selectedValue === "none" ? "text" : selectedValue;
+      const accent = selectedValue ==="none" ? "text" : selectedValue;
       const properties = {
         "--spice-text": `var(--spice-${selectedValue})`,
         "--spice-button-active": `var(--spice-${selectedValue})`,
